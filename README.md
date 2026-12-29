@@ -107,7 +107,7 @@ This repository contains free resources to learn System Design concepts and prep
 - [Design Autocomplete for Search Engines](https://algomaster.io/learn/system-design-interviews/design-search-autocomplete-system) ✅
 - [Design Load Balancer](https://algomaster.io/learn/system-design-interviews/design-load-balancer) ✅
 - [Design Content Delivery Network (CDN)](https://www.youtube.com/watch?v=8zX0rue2Hic) ✅
-- [Design Parking Garage](https://www.youtube.com/watch?v=NtMvNh0WFVM)
+- [Design Parking Garage](https://www.youtube.com/watch?v=NtMvNh0WFVM) ✅
 - [Design Vending Machine](https://www.youtube.com/watch?v=D0kDMUgo27c)
 - [Design Distributed Key-Value Store](https://www.youtube.com/watch?v=rnZmdmlR-2M)
 - [Design Distributed Cache](https://www.youtube.com/watch?v=iuqZvajTOyA)
