@@ -109,7 +109,7 @@ This repository contains free resources to learn System Design concepts and prep
 - [Design Content Delivery Network (CDN)](https://www.youtube.com/watch?v=8zX0rue2Hic) ✅
 - [Design Parking Garage](https://www.youtube.com/watch?v=NtMvNh0WFVM) ✅
 - [Design Vending Machine](https://www.youtube.com/watch?v=D0kDMUgo27c) ✅
-- [Design Distributed Key-Value Store](https://www.youtube.com/watch?v=rnZmdmlR-2M)
+- [Design Distributed Key-Value Store](https://www.youtube.com/watch?v=rnZmdmlR-2M) ✅
 - [Design Distributed Cache](https://www.youtube.com/watch?v=iuqZvajTOyA)
 - [Design Authentication System](https://www.youtube.com/watch?v=uj_4vxm9u90)
 - [Design Unified Payments Interface (UPI)](https://www.youtube.com/watch?v=QpLy0_c_RXk)
